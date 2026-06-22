@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Abdullah Ibrahim — Front-End Developer & UI/UX Designer. Crafting pixel-perfect, responsive web experiences with modern CSS and sleek visual design.">
+  <meta name="keywords" content="Abdullah Ibrahim, Front-End Developer, UI Designer, CSS Flexbox, Glassmorphism, Web Developer Portfolio">
+  <meta name="author" content="Abdullah Ibrahim">
+  <title>Abdullah Ibrahim — Front-End Developer & UI/UX Designer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Outfit:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="pro.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="loader">
+    <div class="loader-logo">ABDULLAH IBRAHIM</div>
+    <div class="loader-track"><div class="loader-fill"></div></div>
+  </div>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about" onclick="closeMobile()">About</a>
+    <a href="#skills" onclick="closeMobile()">Skills</a>
+    <a href="#projects" onclick="closeMobile()">Projects</a>
+    <a href="#contact" onclick="closeMobile()">Contact</a>
+  </div>
+
+  <nav id="nav">
+    <a href="#hero" class="nav-brand">!!<span>.</span> Developer</a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="nav-hire"><span class="nav-hi/re-text">Hire Me<span></a>
+    <div class="hamburger" id="burger" onclick="toggleMobile()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <section id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-glow-orb hero-glow-1"></div>
+    <div class="hero-glow-orb hero-glow-2"></div>
+    
+    <div class="container">
+      <div class="hero-inner">
+        <div class="hero-left">
+          <div class="hero-badge">
+            <div class="badge-dot"></div>
+            <span class="badge-text">Available for freelance &amp; full-time</span>
+          </div>
+          <div class="hero-name">
+            <span class="hero-name-line">ABDULLAH</span>
+            <span class="hero-name-line">IBRAHIM</span>
+          </div>
+          <div class="hero-role">// Front-End Developer &amp; UI/UX Designer</div>
+          <p class="hero-desc">
+            Crafting high-end digital solutions by transforming complex requirements into <strong>fluid user interfaces</strong> with structural code discipline.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn-primary">Explore My Work</a>
+            <a href="#contact" class="btn-ghost">Get In Touch</a>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <div class="stat-num">1+</div>
+              <div class="stat-label">Years Experience</div>
+            </div>
+            <div class="hero-stat">
+              <div class="stat-num">4+</div>
+              <div class="stat-label">Projects Completed</div>
+            </div>
+            <div class="hero-stat">
+              <div class="stat-num">80%</div>
+              <div class="stat-label">Happy Clients</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="hero-card glass">
+            <div class="hc-header">
+              <div class="hc-avatar">A</div>
+              <div>
+                <div class="hc-name">Abdullah Ibrahim</div>
+                <div class="hc-role">UI / UX Developer</div>
+              </div>
+            </div>
+            <div class="hc-skills">
+              <div class="hc-skill-row">
+                <div class="hc-skill-label"><span>CSS Flexbox / Grid</span><span>77%</span></div>
+                <div class="hc-bar-bg"><div class="hc-bar-fill" style="width:77%"></div></div>
+              </div>
+              <div class="hc-skill-row">
+                <div class="hc-skill-label"><span>Responsive Architecture</span><span>75%</span></div>
+                <div class="hc-bar-bg"><div class="hc-bar-fill" style="width:75%"></div></div>
+              </div>
+              <div class="hc-skill-row">
+                <div class="hc-skill-label"><span>Vanilla JavaScript</span><span>68%</span></div>
+                <div class="hc-bar-bg"><div class="hc-bar-fill" style="width:68%"></div></div>
+              </div>
+            </div>
+            <div class="hc-tags">
+              <span class="hc-tag">Flexbox</span>
+              <span class="hc-tag">UI/UX</span>
+              <span class="hc-tag">Clean Code</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll Down</span>
+      <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="about-inner">
+        <div class="about-visual sr">
+          <div class="about-corner corner-tl"></div>
+          <div class="about-frame">
+            <div class="about-frame-inner">
+              <div class="about-initials"><img src="IMG_4700.JPG" alt="ABDULLAH IBRAHIM"></div>
+              <div class="about-photo-label">Abdullah Ibrahim</div>
+            </div>
+          </div>
+          <div class="about-floating-badge glass">
+            <div class="afb-num">1+</div>
+            <div class="afb-text">Years of<br>Digital<br>Craft</div>
+          </div>
+          <div class="about-corner corner-br"></div>
+        </div>
+        <div class="about-content">
+          <div class="label sr"> <strong>1</strong>/ Profile</div>
+          <h2 class="display-lg sr sr-d1" style="margin-top:16px">ENGINEERING SLEEK<br><span class="accent-text">DIGITAL EXPERIENCES</span></h2>
+          <div class="about-bio sr sr-d2">
+            <p>
+              I am a dedicated <strong>Front-End Developer &amp; UI/UX Designer</strong> specializing in producing precise layouts and immersive web layouts.
+            </p>
+            <p>
+              My development methodology centers heavily around structural code layouts, advanced <strong>CSS Flexbox system architectures</strong>, and responsive logic.
+            </p>
+          </div>
+          <div class="about-list sr sr-d3">
+            <div class="about-list-item">Advanced interactive UI scripting with optimized component life cycles.</div>
+            <div class="about-list-item">Absolute mastery over structural responsive design frameworks built from absolute scratch.</div>
+          </div>
+          <div class="about-pills sr sr-d4">
+            <span class="pill">Flexbox Expert</span>
+            <span class="pill">Pixel Perfect</span>
+            <span class="pill">Brutalist/Minimalist</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="container">
+      <div class="skills-header">
+        <div>
+          <div class="label sr"><strong>2</strong> / Capabilities</div>
+          <h2 class="display-lg sr sr-d1" style="margin-top:16px">TECHNICAL ARSENAL</h2>
+        </div>
+        <p class="skills-desc body-sm sr sr-d2">
+          Building fast, scalable, and visually stunning web experiences that blend performance with modern design.
+        </p>
+      </div>
+      <div class="skills-flex">
+        <div class="skill-card glass sr sr-d1">
+          <div class="skill-icon">🚀</div>
+          <div class="skill-title">CSS3 Flexbox / Layout Layouts</div>
+          <div class="skill-bar-row">
+            <div class="skill-bar-meta"><span>Dominance Depth</span><span class="pct">77%</span></div>
+            <div class="skill-bar-bg"><div class="skill-bar-val" data-w="77"></div></div>
+          </div>
+          <div class="skill-tags"><span class="stag">Flexbox</span><span class="stag">Grid</span><span class="stag">Layout Logic</span></div>
+        </div>
+        <div class="skill-card glass sr sr-d2">
+          <div class="skill-icon">🎨</div>
+          <div class="skill-title">Modern UI Design Systems</div>
+          <div class="skill-bar-row">
+            <div class="skill-bar-meta"><span>Execution Polish</span><span class="pct">66%</span></div>
+            <div class="skill-bar-bg"><div class="skill-bar-val" data-w="66"></div></div>
+          </div>
+          <div class="skill-tags"><span class="stag">Glassmorphism</span><span class="stag">Figma Conversion</span></div>
+        </div>
+        <div class="skill-card glass sr sr-d3">
+          <div class="skill-icon">⚙️</div>
+          <div class="skill-title">Core Native JavaScript (ES6+)</div>
+          <div class="skill-bar-row">
+            <div class="skill-bar-meta"><span>Interactive Integration</span><span class="pct">68%</span></div>
+            <div class="skill-bar-bg"><div class="skill-bar-val" data-w="68"></div></div>
+          </div>
+          <div class="skill-tags"><span class="stag">DOM Manipulation</span><span class="stag">JSON/APIs</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="container">
+      <div class="projects-intro">
+        <div class="label sr"><strong>3</strong> / PORTFOLIO CASES</div>
+        <h2 class="display-lg sr sr-d1" style="margin-top:16px">Case Studies</h2>
+      </div>
+      <div class="projects-flex">
+        <div class="project-card glass sr sr-d1">
+          <div class="project-visual pv-1">
+         <img src="personal.png" alt="personal">
+            <div class="pv-overlay"></div>
+            <div class="pv-deco"></div>
+          </div>
+          <div class="project-content">
+            <div class="project-num">Case Study <strong>1</strong></div>
+            <div class="project-title">Personal-Trainer</div>
+            <p class="project-desc">A high-performance personal trainer platform featuring customized training programs, muscle-building strategies, fat-loss solutions, and professional coaching services with a modern and motivating visual design.</p>
+            <div class="project-highlights">
+              <div class="ph-item">Advanced training program development for balanced strength, conditioning, and physique enhancement.</div>
+              <div class="ph-item">Personalized fitness coaching systems and performance-driven training program implementations.</div>
+            </div>
+            <div class="project-stack"><span class="pstack-tag">HTML5</span><span class="pstack-tag">Flexbox UI</span><span class="pstack-tag">JS Interaction</span> <span class="pstack-tag">CSS</span></div>
+            <a target="_blank"   href="https://abdallahebrahim104.github.io/Personal-Trainer/" class="project-link">Begin Your Transformation →</a>
+          </div>
+        </div>
+        <div class="project-card glass reverse sr sr-d2">
+          <div class="project-visual pv-2">
+            <img src="pizza.jpg" alt="primos">
+            <div class="pv-overlay"></div>
+            <div class="pv-deco"></div>
+          </div>
+          <div class="project-content">
+            <div class="project-num">Case Study <strong>2</strong></div>
+            <div class="project-title">Primo's Pizza</div>
+            <p class="project-desc">Visual Identity: "Engineered with a high-contrast vintage palette combining warm beige textures and deep brown tones to deliver an instant rustic atmosphere."</p>
+            <div class="project-stack"><span class="pstack-tag">Responsive Styling</span><span class="pstack-tag">HTML5</span>  <span class="pstack-tag">CSS</span></div>
+            <a target="_blank"  href="https://abdallahebrahim104.github.io/Primo-s-American-Pizza/" class="project-link">Discover Our Crust Story →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="contact-inner">
+        <div class="contact-left">
+          <div class="label sr"><strong>4</strong> Engagement</div>
+          <h2 class="display-lg sr sr-d1" style="margin-top:16px">LET'S START<br>SOMETHING REAL</h2>
+          <p class="body-lg contact-tagline sr sr-d2">Have an execution idea, a detailed UI layout requirement, or a full system migration? Reach out instantly.</p>
+          <div class="contact-methods sr sr-d3">
+            <div class="cm-item glass">
+              <div class="cm-icon">✉️</div>
+              <div>
+                <div class="cm-label">Direct Inbox</div>
+              <div class="cm-val">
+    <a href="mailto:abdallahebrahim104@gmail.com">abdallahebrahim104@gmail.com</a>
+              </div>
+              </div>
+            </div>
+            <div class="cm-item glass">
+              <div class="cm-icon">📍</div>
+              <div>
+                <div class="cm-label">Availability Core</div>
+                <div class="cm-val">Giza, Egypt (Remote Work Worldwide)</div>
+              </div>
+            </div>
+          </div>
+          <div class="social-row sr sr-d4">
+           <a href="https://github.com/abdallahebrahim104" target="_blank" class="soc-btn">GH</a>
+<a href="https://www.facebook.com/Abdallah Ebrahim" target="_blank" class="soc-btn">FB</a>
+<a href="https://wa.me/201020084722" target="_blank" class="soc-btn">WA</a>
+          </div>
+        </div>
+        <div class="contact-right sr sr-d2">
+        <div class="contact-form glass">
+  <div class="cf-row">
+    <div class="cf-group">
+      <label class="cf-label">Name</label>
+      <input id="txtName" class="cf-input" type="text" placeholder="Mr. Ahmed">
+    </div>
+    <div class="cf-group">
+      <label class="cf-label">Email Address</label>
+      <input id="txtEmail" class="cf-input" type="email" placeholder="name@ahmed.com">
+    </div>
+  </div>
+  <div class="cf-group">
+    <label class="cf-label">Project Scope Message</label>
+    <textarea id="txtMessage" class="cf-textarea" placeholder="DESCRIBE PROJECT ARCHITECTURE & TARGET ARCHETYPE..."></textarea>
+  </div>
+  <button class="cf-submit" onclick="sendMsg()">submit</button>
+</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-logo">!!<span>.</span>Developer</div>
+    <div class="footer-copy">&copy; © 2026 Abdullah Ibrahim. Fully responsive interface deployment engine core.</div>
+    <a href="#hero" class="footer-top">Back To TOP ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
